@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عالم الكرتون | Cartoon World</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="signup-page" class="auth-wrapper">
+        <div class="auth-card">
+            <h2>إنشاء حساب جديد 🚀</h2>
+            <p>انضم إلينا واستمتع بأحدث أفلام الكرتون!</p>
+            <form id="signup-form">
+                <div class="input-group">
+                    <label><i class="fas fa-user"></i> الاسم:</label>
+                    <input type="text" id="username" placeholder="أدخل اسمك بالكامل">
+                    <span class="error-msg" id="name-error"></span>
+                </div>
+                <div class="input-group">
+                    <label><i class="fas fa-envelope"></i> البريد الإلكتروني:</label>
+                    <input type="email" id="email" placeholder="name@example.com">
+                    <span class="error-msg" id="email-error"></span>
+                </div>
+                <button type="submit" class="btn-main">إنشاء حساب <i class="fas fa-arrow-left"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <div id="main-site" class="hidden">
+        
+        <header class="main-header">
+            <div class="logo">
+                <i class="fas fa-film"></i> Cartoon <span>World</span>
+            </div>
+            <nav class="navbar">
+                <a href="#home">الرئيسية</a>
+                <a href="#latest">أحدث الكرتون</a>
+                <a href="#videos">فيديوهات</a>
+                <a href="#movies">أفلام</a>
+                <a href="#contact">تواصل معنا</a>
+            </nav>
+        </header>
+
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>استمتع بأحدث أفلام الكرتون بجودة عالية وتجربة ممتعة! ✨</h1>
+                <p>منصتك المفضلة لمشاهدة مغامراتك الكرتونية المفضلة في أي وقت ومن أي مكان.</p>
+                <a href="#movies" class="btn-secondary">ابدأ المشاهدة الآن</a>
+            </div>
+        </section>
+
+        <section id="latest" class="section-container">
+            <h2 class="section-title">🔥 أحدث الكرتون المضاف</h2>
+            <div class="grid-4">
+                <div class="img-card"><img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500" alt="Cartoon 1"><div class="overlay"><h4>مغامرة الفضاء</h4></div></div>
+                <div class="img-card"><img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=500" alt="Cartoon 2"><div class="overlay"><h4>عالم الأنمي</h4></div></div>
+                <div class="img-card"><img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?w=500" alt="Cartoon 3"><div class="overlay"><h4>الأصدقاء المرحون</h4></div></div>
+                <div class="img-card"><img src="https://images.unsplash.com/photo-1560942485-b2a11cc13456?w=500" alt="Cartoon 4"><div class="overlay"><h4>وادي السحر</h4></div></div>
+            </div>
+        </section>
+
+        <section id="videos" class="section-container bg-alt">
+            <h2 class="section-title">📺 فيديوهات مميزة</h2>
+            <div class="video-grid">
+                <div class="video-card">
+                    <iframe src="https://www.youtube.com/embed/VnFPcdBD5OQ" title="فيلم كرتون تنة و رنة" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <h3>تنة و رنة</h3>
+                </div>
+                <div class="video-card">
+                    <iframe src="https://www.youtube.com/embed/EsGkXt6nneE" title="فيلم كرتون ماشا و الدوب" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <h3>ماشا و الدوب</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="movies" class="section-container">
+            <h2 class="section-title">🎬 أفلام كرتون كاملة</h2>
+            <div class="movies-grid">
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500" alt="Movie">
+                    <div class="movie-info">
+                        <h3>فيلم مغامرة الغابة</h3>
+                        <a href="#" class="btn-watch">شاهد الآن <i class="fas fa-play"></i></a>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?w=500" alt="Movie">
+                    <div class="movie-info">
+                        <h3>بطل المدينة الخارق</h3>
+                        <a href="#" class="btn-watch">شاهد الآن <i class="fas fa-play"></i></a>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?w=500" alt="Movie">
+                    <div class="movie-info">
+                        <h3>رحلة تحت أعماق البحار</h3>
+                        <a href="#" class="btn-watch">شاهد الآن <i class="fas fa-play"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-container bg-alt">
+            <div class="contact-wrapper">
+                <h2 class="section-title">📩 تواصل معنا</h2>
+                <form id="contact-form">
+                    <input type="text" id="contact-name" placeholder="الاسم بالكامل" required>
+                    <input type="email" id="contact-email" placeholder="البريد الإلكتروني" required>
+                    <textarea id="contact-message" rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+                    <button type="submit" class="btn-main">إرسال الرسالة <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+
+        <footer class="main-footer">
+            <p>جميع الحقوق محفوظة © 2026 | عالم الكرتون</p>
+            <p style="margin-top: 5px; font-size: 14px; color: var(--secondary-color); font-weight: bold;">مصنوع بواسطة مي محمد ✨</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </footer>
+    </div>
+
+    <button id="scrollTopBtn" title="الرجوع للأعلى"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
